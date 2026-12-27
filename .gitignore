@@ -1,0 +1,22 @@
+# Visual Studio local state and build outputs
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+*.exe
+*.dll
+*.log
+# Database files and backups (may contain personal contacts)
+*.mdf
+*.ldf
+*.ndf
+*.bak
+# Local settings
+.env
+*.local.config
+Thumbs.db
+.DS_Store
