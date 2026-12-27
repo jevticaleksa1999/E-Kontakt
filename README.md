@@ -2,6 +2,12 @@
 
 A Windows Forms academic project for managing personal and business contacts. The application uses C#, .NET Framework 4.8, ADO.NET and Microsoft SQL Server. The user interface is in Serbian.
 
+## Application preview
+
+![E-Kontakt desktop application](Preview.png)
+
+Screenshot of the original interface with fictional contact data.
+
 ## Features
 
 - Create, browse, update and delete contacts with automatically generated IDs.
